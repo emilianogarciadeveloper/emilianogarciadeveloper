@@ -1,70 +1,199 @@
 <!--
-  Profile README. Name is always "Emiliano Garcia" (no accent). No aliases, badges or stats cards.
-  Add the website link to the intro and Contact once the domain is live.
+Profile README.
+Professional name: Emiliano Garcia (without accent).
+No aliases, badges, GitHub stats cards, or artificial metrics.
+Keep project links unpublished until repositories are documented and ready.
 -->
 
-![Emiliano Garcia, Senior Full Stack Web Developer](./banner.svg)
+![Emiliano Garcia — Senior Full Stack Developer](./banner.svg)
 
-I'm Emiliano Garcia, a senior full stack developer. For more than 8 years I've built, maintained and improved production web systems for clients and agencies in the US, Spain, Canada and Australia, working remotely from Argentina.
+# Emiliano Garcia
 
-My main stack is PHP, Laravel, React and WordPress/WooCommerce. Most of my specialist work is in accessibility and web performance.
+### Senior Full Stack Developer & Technical Consultant
 
-[LinkedIn](https://www.linkedin.com/in/emilianogarciadeveloper/)
+Software Engineering · Web Accessibility · AI & Automation · Infrastructure
 
-### Focus
+I'm a Senior Full Stack Developer and Technical Consultant with 8+ years of professional experience building, maintaining, and improving production software for businesses, digital agencies, and international clients.
 
-**Full stack applications:** Laravel APIs, auth and permissions, queues and integrations, with React front ends on Vite.
+My work spans custom applications, software architecture, API integrations, web accessibility, performance optimization, infrastructure, and automation.
 
-**WordPress and WooCommerce:** custom themes, plugins and blocks written in PHP, payment integrations, migrations and long-term maintenance. No page builders.
+I work across the stack, from frontend interfaces and backend systems to databases, servers, deployment, and production troubleshooting.
 
-**Accessibility:** more than 500 sites audited or remediated since 2021, first against WCAG 2.1 AA and now 2.2 AA. Automated scans with axe and Pa11y, then manual keyboard and screen-reader testing, fixes delivered per success criterion and retested.
+I can integrate into established engineering teams or take ownership of complete projects, from technical planning and architecture to implementation, testing, deployment, and ongoing maintenance.
 
-**Performance:** Core Web Vitals diagnosed across the whole request, from assets and third-party scripts to PHP, MySQL, caching and Nginx. Measure, fix at the source, measure again.
+My broader technical background dates back to 2008, when I started working with computer hardware, electronics, operating systems, networking, and IT support.
 
-**AI and automation:** retrieval-augmented generation, tool calling, structured outputs and webhook-driven workflows, with logging and evaluation.
+**Portfolio:** https://emilianogarcia.dev/
 
-### How I work
+**LinkedIn:** https://www.linkedin.com/in/emilianogarciadeveloper/
 
-I read an existing system before changing it, ship in small reviewable increments, test what matters and document decisions for whoever comes next. Much of my work is white-label, inside an agency's own tickets, repositories and release process.
+**AccessAuditLab:** https://accessauditlab.com/
 
-Most client work lives in private GitHub and Bitbucket repositories. The public repositories here show the same practices in reusable or sanitized form.
+---
+
+## Areas of Expertise
+
+### Software Engineering & Full Stack Development
+
+- Custom web applications and business software.
+- Backend development with PHP, Laravel, and Node.js.
+- Frontend development with JavaScript and React.
+- REST APIs, authentication, authorization, and third-party integrations.
+- Relational databases, data modeling, and application architecture.
+- Legacy application modernization and technical troubleshooting.
+
+### Web Accessibility & WCAG Remediation
+
+My professional experience includes auditing or remediating more than 500 websites, working with WCAG 2.1/2.2 AA and accessibility requirements associated with ADA and Section 508.
+
+My accessibility work includes:
+
+- Automated assessments using axe-core and Pa11y.
+- Manual keyboard and screen reader testing.
+- Semantic HTML, ARIA, accessible forms, and interactive components.
+- Code-level remediation and verification of fixes.
+- Accessibility documentation, technical reporting, and ongoing improvement.
+
+### WordPress & WooCommerce Engineering
+
+- Custom WordPress themes, plugins, and functionality.
+- Advanced Custom Fields and custom content architectures.
+- WooCommerce integrations and customizations.
+- Custom frontend implementation without page builders.
+- Performance optimization, migrations, security, and maintenance.
+
+### Performance, Infrastructure & Security
+
+- Core Web Vitals and Lighthouse diagnostics.
+- Frontend and backend performance optimization.
+- Linux server administration.
+- Nginx, Apache, PHP-FPM, and hosting environments.
+- Database and caching optimization.
+- Website migrations and production deployments.
+- Web application hardening, malware remediation, and incident troubleshooting.
+
+### AI, Data & Automation
+
+- AI integrations and API-based solutions.
+- Retrieval-Augmented Generation (RAG).
+- AI assistants and conversational interfaces.
+- Web scraping and data processing.
+- Workflow automation and third-party integrations.
+- Internal tools, dashboards, and reporting systems.
+
+---
+
+## AccessAuditLab
+
+I'm the founder of [AccessAuditLab](https://accessauditlab.com/), an independent initiative focused on digital accessibility engineering, technical audits, and remediation.
+
+Started in April 2026, the initiative provides specialized accessibility services for businesses, organizations, and digital agencies.
+
+Its areas of focus include WCAG 2.1/2.2 AA assessments, ADA and Section 508 accessibility consulting, manual testing, code-level remediation, and white-label accessibility services.
+
+AccessAuditLab builds on my broader professional experience in software engineering and web accessibility.
+
+---
+
+## How I Work
+
+I believe reliable software comes from understanding the problem, making sound technical decisions, and validating the results.
+
+My approach emphasizes:
+
+- Understanding existing systems before changing them.
+- Choosing technologies based on project requirements.
+- Building maintainable and accessible solutions.
+- Delivering work in small, reviewable increments.
+- Testing functionality, performance, and accessibility.
+- Documenting important architectural and technical decisions.
+- Considering security and long-term maintainability.
+
+I also collaborate as a white-label technical partner for digital agencies, working within their repositories, workflows, and delivery processes.
+
+Much of my professional work is maintained in private GitHub and Bitbucket repositories due to client confidentiality.
+
+---
+
+## Professional Experience
+
+### Senior Full Stack Developer & Technical Consultant
+**Independent | Remote | May 2018 – Present**
+
+Custom software development, web applications, APIs, WordPress engineering, accessibility remediation, performance optimization, infrastructure, AI integrations, and technical consulting for businesses and international agencies.
+
+### Full Stack Developer
+**Grossa | Part-time | Remote | September 2026 – Present**
+
+Development, maintenance, accessibility improvements, performance optimization, integrations, and technical support for international web projects.
+
+### Full Stack Developer
+**Grossa | Full-time | Remote | February 2021 – August 2026**
+
+Full stack development of websites, custom applications, dashboards, integrations, and automation solutions.
+
+Responsibilities included WordPress and WooCommerce engineering, frontend and backend development, APIs, performance optimization, accessibility improvements, server management, and AI integrations.
+
+### Web Developer
+**Thalú | Part-time | Hybrid | July 2019 – August 2021**
+
+Custom WordPress development, PHP programming, responsive frontend implementation, reusable components, performance improvements, and production support.
+
+### Web Developer
+**Ide Consultora | Full-time | On-site | August 2018 – June 2019**
+
+WordPress customization, PHP development, web interfaces, maintenance, troubleshooting, and responsive HTML email development.
+
+---
+
+## Technology Stack
+
+**Languages:** PHP, JavaScript, Python, SQL, HTML, CSS
+
+**Backend:** Laravel, Node.js, FastAPI, REST APIs
+
+**Frontend:** React, Vite, Bootstrap, jQuery, SCSS
+
+**CMS & E-commerce:** WordPress, WooCommerce, ACF
+
+**Databases:** MySQL, PostgreSQL
+
+**Infrastructure:** Linux, Ubuntu, Nginx, Apache, PHP-FPM, Docker, Cloudflare
+
+**Accessibility & Performance:** WCAG, axe-core, Pa11y, Lighthouse, Core Web Vitals
+
+**Development Tools:** Git, GitHub, GitLab, Bitbucket, Composer, npm
+
+**AI & Automation:** LLM APIs, RAG, AI Assistants, Web Scraping, Workflow Automation
+
+---
 
 <!--
-### Selected engineering work
-Uncomment each entry only when the repository is public, documented and tested.
+SELECTED ENGINEERING WORK
 
-**[WCAG Remediation Toolkit](https://github.com/emilianogarciadeveloper/wcag-remediation-toolkit)**
-Manual accessibility QA workflows, WCAG 2.2 AA checklists and accessible component patterns.
+Publish this section when the repositories are public,
+documented, tested, and ready for professional review.
 
-**[Web Performance Playbook](https://github.com/emilianogarciadeveloper/web-performance-playbook)**
-Measurement-driven Core Web Vitals diagnostics for PHP, WordPress and Nginx stacks.
+### WCAG Remediation Toolkit
+https://github.com/emilianogarciadeveloper/wcag-remediation-toolkit
 
-**[WP Production Starter](https://github.com/emilianogarciadeveloper/wp-production-starter)**
-Custom WordPress theme architecture with build tooling, CPTs, ACF, accessibility and performance defaults.
+### Web Performance Playbook
+https://github.com/emilianogarciadeveloper/web-performance-playbook
+
+### WP Production Starter
+https://github.com/emilianogarciadeveloper/wp-production-starter
 -->
 
-### Experience in production
+## Let's Connect
 
-Production experience since 2018, from front end and WordPress to full platforms, infrastructure and AI systems. Some roles run concurrently: independent freelance and white-label work alongside contract positions.
+I'm open to remote engineering opportunities, technical consulting, freelance projects, B2B contracts, and long-term collaborations with businesses and digital agencies.
 
-**Freelance Full Stack Developer & Web Consultant** · Independent · Remote · 2019–present
+Whether you need a developer to join an existing team or someone to take ownership of a technical project, feel free to get in touch.
 
-Custom web development, integrations, performance, accessibility, automation and technical problem-solving for companies, digital agencies and international clients, including white-label delivery under agencies' brands. PHP, Laravel, JavaScript, React, Node.js, MySQL, WordPress/WooCommerce, REST APIs and AI/RAG.
+**Website:** https://emilianogarcia.dev/
 
-**Full Stack Developer** · Grossa · Part-time · Remote · 2021–present
+**LinkedIn:** https://www.linkedin.com/in/emilianogarciadeveloper/
 
-End-to-end development of sites, apps, dashboards, integrations and AI solutions with WordPress, WooCommerce, PHP, Laravel, React, Vite, MySQL and REST APIs: custom themes and plugins, responsive front end, performance and Core Web Vitals, accessibility fixes, server support, and AI/automation (OpenAI/Claude, RAG, chatbots, Looker Studio dashboards).
-
-**Web Developer** · Thalú · Part-time · Hybrid · 2019–2021
-
-Custom WordPress solutions and PHP development, pixel-perfect responsive front end from design files, custom templates and reusable components, bug fixing, performance improvements and production support.
-
-**Web Developer** · Ide Consultora · On-site · 2018–2019
-
-Full-stack WordPress development and customization, custom features and web interfaces, bug fixing, performance and server support, plus responsive HTML email and newsletter development for campaigns.
-
-### Stack
-
-PHP, Laravel, JavaScript, React, Vite, Node.js, WordPress, WooCommerce, MySQL, REST APIs, Linux, Nginx, PHP-FPM, Cloudflare, Git, axe, Pa11y, Lighthouse, Python/FastAPI for AI services.
+**Accessibility Consulting:** https://accessauditlab.com/
 
 ![Let's build something fast and reliable.](./footer.svg)
