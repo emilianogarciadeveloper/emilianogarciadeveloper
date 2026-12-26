@@ -1,199 +1,169 @@
-<!--
-Profile README.
-Professional name: Emiliano Garcia (without accent).
-No aliases, badges, GitHub stats cards, or artificial metrics.
-Keep project links unpublished until repositories are documented and ready.
--->
-
-![Emiliano Garcia — Senior Full Stack Developer](./banner.svg)
+<!-- Professional profile: Emiliano Garcia. No artificial metrics or unpublished repository links. -->
+![Emiliano Garcia — Software engineering, artificial intelligence and technology consulting](./banner.svg)
 
 # Emiliano Garcia
+**Senior Full Stack Developer & Independent Technology Consultant**
 
-### Senior Full Stack Developer & Technical Consultant
+I design, build and modernize intelligent software, scalable web applications and reliable digital infrastructure for businesses, agencies and international engineering teams.
 
-Software Engineering · Web Accessibility · AI & Automation · Infrastructure
+Since 2018, my professional work has connected software architecture, full-stack development, AI integration, digital accessibility, performance and infrastructure. I take ownership of complete projects or integrate into established teams, from technical assessment and architecture to deployment and ongoing maintenance.
 
-I'm a Senior Full Stack Developer and Technical Consultant with 8+ years of professional experience building, maintaining, and improving production software for businesses, digital agencies, and international clients.
+[**Explore my portfolio**](https://emilianogarcia.dev/en/) · [LinkedIn](https://www.linkedin.com/in/emilianogarciadeveloper/) · [Contact](mailto:contact@emilianogarcia.dev)
 
-My work spans custom applications, software architecture, API integrations, web accessibility, performance optimization, infrastructure, and automation.
+## Engineering capabilities
 
-I work across the stack, from frontend interfaces and backend systems to databases, servers, deployment, and production troubleshooting.
+![Five connected engineering disciplines: AI, software, infrastructure, accessibility and consulting](./assets/capabilities.svg)
 
-I can integrate into established engineering teams or take ownership of complete projects, from technical planning and architecture to implementation, testing, deployment, and ongoing maintenance.
+| Discipline | Solutions |
+|---|---|
+| Artificial intelligence | RAG, LLM applications, agents, document intelligence, automation, MCP, private AI and evaluation |
+| Software engineering | Enterprise applications, SaaS, APIs, integrations, ecommerce and legacy modernization |
+| Infrastructure & DevOps | Linux, containers, deployment architecture, monitoring, rollback and production reliability |
+| Accessibility & quality | WCAG assessments, code-level remediation, assistive technology testing and fix verification |
+| Technology consulting | Architecture, technical planning, system assessment and engineering delivery |
 
-My broader technical background dates back to 2008, when I started working with computer hardware, electronics, operating systems, networking, and IT support.
+## Artificial intelligence & automation
 
-**Portfolio:** https://emilianogarcia.dev/
+![Reference architecture: documents enter retrieval, context feeds an LLM, and answers include sources; tools require authorization and evaluation](./assets/ai.svg)
 
-**LinkedIn:** https://www.linkedin.com/in/emilianogarciadeveloper/
+I approach AI as an engineering discipline: models, data, retrieval, application logic, evaluation, permissions and operational reliability must work together.
 
-**AccessAuditLab:** https://accessauditlab.com/
+- **Knowledge systems:** RAG, document ingestion, chunking, embeddings, vector databases, hybrid retrieval and knowledge graphs.
+- **Intelligent applications:** conversational interfaces, structured output, document processing, multimodal architectures and business automation.
+- **Agentic systems:** tool orchestration, MCP, permissions, human oversight and multi-agent workflows.
+- **AI infrastructure:** private inference, model adaptation, evaluation, observability and LLMOps.
 
----
+My professional work includes retrieval-augmented assistants, document processing, AI integrations and webhook-based automation. My independent engineering work and advanced training extend these capabilities into additional architectures and use cases.
 
-## Areas of Expertise
+[Explore AI engineering](https://emilianogarcia.dev/es/servicios/ingenieria-ia/)
 
-### Software Engineering & Full Stack Development
+## Software engineering & architecture
 
-- Custom web applications and business software.
-- Backend development with PHP, Laravel, and Node.js.
-- Frontend development with JavaScript and React.
-- REST APIs, authentication, authorization, and third-party integrations.
-- Relational databases, data modeling, and application architecture.
-- Legacy application modernization and technical troubleshooting.
+![Reference application architecture from React interface through APIs, relational data, background workers and external integrations](./assets/software.svg)
 
-### Web Accessibility & WCAG Remediation
+I build custom applications, business platforms and integrations with an emphasis on architectural clarity, maintainability and production reliability.
 
-My professional experience includes auditing or remediating more than 500 websites, working with WCAG 2.1/2.2 AA and accessibility requirements associated with ADA and Section 508.
+- PHP, Laravel, Node.js, JavaScript and React.
+- REST APIs, authentication, authorization, relational data modeling and background processing.
+- SaaS architectures, enterprise workflows, dashboards and internal tools.
+- WordPress and WooCommerce engineering: custom themes, plugins, ACF, checkout, payments and integrations.
+- Legacy modernization, migrations, technical troubleshooting and production maintenance.
 
-My accessibility work includes:
+[Explore software engineering](https://emilianogarcia.dev/es/servicios/ingenieria-software/)
 
-- Automated assessments using axe-core and Pa11y.
-- Manual keyboard and screen reader testing.
-- Semantic HTML, ARIA, accessible forms, and interactive components.
-- Code-level remediation and verification of fixes.
-- Accessibility documentation, technical reporting, and ongoing improvement.
+## Accessibility engineering
 
-### WordPress & WooCommerce Engineering
+![Accessibility engineering workflow: automated and manual testing, evidence, code-level remediation and verification](./assets/accessibility.svg)
 
-- Custom WordPress themes, plugins, and functionality.
-- Advanced Custom Fields and custom content architectures.
-- WooCommerce integrations and customizations.
-- Custom frontend implementation without page builders.
-- Performance optimization, migrations, security, and maintenance.
+**500+ websites audited or remediated for accessibility since 2021.**
 
-### Performance, Infrastructure & Security
+My work includes WCAG 2.1/2.2 AA assessments, accessibility requirements associated with ADA and Section 508, automated and manual testing, keyboard and screen reader testing, semantic HTML, ARIA, accessible interactions, remediation and regression verification.
 
-- Core Web Vitals and Lighthouse diagnostics.
-- Frontend and backend performance optimization.
-- Linux server administration.
-- Nginx, Apache, PHP-FPM, and hosting environments.
-- Database and caching optimization.
-- Website migrations and production deployments.
-- Web application hardening, malware remediation, and incident troubleshooting.
+I am the founder of [**Access Audit Lab**](https://accessauditlab.com/), an independent practice dedicated to accessibility audits, technical remediation, fix verification and specialized accessibility programs.
 
-### AI, Data & Automation
+## Infrastructure, performance & security
 
-- AI integrations and API-based solutions.
-- Retrieval-Augmented Generation (RAG).
-- AI assistants and conversational interfaces.
-- Web scraping and data processing.
-- Workflow automation and third-party integrations.
-- Internal tools, dashboards, and reporting systems.
+![Controlled deployment architecture: staging, verification, production release and rollback](./assets/infrastructure.svg)
 
----
+- Linux administration, Nginx, Apache, PHP-FPM, Docker, Cloudflare and hosting environments.
+- Core Web Vitals, frontend resource delivery, server and database optimization, caching.
+- Deployment planning, CI/CD workflows, staging, backups, migrations and rollback.
+- Application hardening, recovery of compromised websites and production diagnostics.
 
-## AccessAuditLab
+[Explore infrastructure and DevOps](https://emilianogarcia.dev/es/servicios/infraestructura/)
 
-I'm the founder of [AccessAuditLab](https://accessauditlab.com/), an independent initiative focused on digital accessibility engineering, technical audits, and remediation.
+## Selected engineering work
 
-Started in April 2026, the initiative provides specialized accessibility services for businesses, organizations, and digital agencies.
+![Portfolio scope: AI, enterprise software, accessibility, ecommerce and infrastructure](./assets/portfolio.svg)
 
-Its areas of focus include WCAG 2.1/2.2 AA assessments, ADA and Section 508 accessibility consulting, manual testing, code-level remediation, and white-label accessibility services.
+My [engineering portfolio](https://emilianogarcia.dev/en/work/) brings together professional case studies, independent projects, interactive demonstrations, product concepts and reference architectures.
 
-AccessAuditLab builds on my broader professional experience in software engineering and web accessibility.
+### Professional case studies
 
----
+| Project | Engineering scope |
+|---|---|
+| [RAG support assistant](https://emilianogarcia.dev/en/work/rag-support-assistant/) | Approved content, retrieval, citations, webhooks and human handoff |
+| [Laravel & React operations dashboard](https://emilianogarcia.dev/en/work/laravel-react-operations-dashboard/) | REST API, relational data, operational workflows and structured reporting |
+| Large-scale WCAG remediation | Automated and manual evaluation, prioritization, code-level fixes and verification |
+| WooCommerce performance optimization | Server, database, resource delivery and checkout reliability |
+| WordPress modernization | Custom theme architecture, structured content and maintainability |
 
-## How I Work
+### Independent projects & architecture demonstrations
 
-I believe reliable software comes from understanding the problem, making sound technical decisions, and validating the results.
+| Project | Engineering scope |
+|---|---|
+| Access Audit Engine | Multimotor accessibility evaluation, normalized findings and evidence processing |
+| [Private enterprise knowledge platform](https://emilianogarcia.dev/en/work/private-enterprise-knowledge-platform/) | Access-aware retrieval, document processing and private inference architecture |
+| [Multi-agent operations automation](https://emilianogarcia.dev/en/work/multiagent-operations-automation/) | Tool orchestration, permissions, task execution and supervision |
+| [RAG evaluation platform](https://emilianogarcia.dev/en/work/rag-evaluation-platform/) | Retrieval quality, ranking and method comparison |
+| [Enterprise MCP integration](https://emilianogarcia.dev/en/work/enterprise-mcp-integration-system/) | Controlled tools, resources, authentication and auditability |
+| [Commercial CRM](https://emilianogarcia.dev/en/work/private-commercial-crm/) | Contacts, opportunities, pipelines and commercial operations |
+| [Project & time management](https://emilianogarcia.dev/en/work/project-time-management-platform/) | Tasks, milestones, time tracking and operational reporting |
+| [Multi-tenant SaaS](https://emilianogarcia.dev/en/work/multitenant-saas-platform/) | Tenant isolation, application services, subscriptions and authorization |
 
-My approach emphasizes:
+These examples illustrate solution design and technical capabilities; reference architectures and concepts are not presented as completed client deliveries. Much of my client work remains in private repositories due to confidentiality.
 
-- Understanding existing systems before changing them.
-- Choosing technologies based on project requirements.
-- Building maintainable and accessible solutions.
-- Delivering work in small, reviewable increments.
-- Testing functionality, performance, and accessibility.
-- Documenting important architectural and technical decisions.
-- Considering security and long-term maintainability.
+[Discover the full project catalog](https://emilianogarcia.dev/en/work/)
 
-I also collaborate as a white-label technical partner for digital agencies, working within their repositories, workflows, and delivery processes.
+## How I work
 
-Much of my professional work is maintained in private GitHub and Bitbucket repositories due to client confidentiality.
+![Engineering delivery process: define, diagnose, architect, implement, validate, deploy and evolve](./assets/process.svg)
 
----
+I work within existing engineering teams or take ownership of entire projects. My approach emphasizes understanding the problem, choosing appropriate technologies, documenting decisions, delivering reviewable changes and validating results before release.
 
-## Professional Experience
+## Technology ecosystem
 
-### Senior Full Stack Developer & Technical Consultant
-**Independent | Remote | May 2018 – Present**
+| Area | Technologies & methods |
+|---|---|
+| Languages | PHP, JavaScript, Python, SQL, HTML, CSS |
+| Backend | Laravel, Node.js, FastAPI, REST APIs, webhooks |
+| Frontend | React, Vite, Bootstrap, jQuery, SCSS |
+| AI & data | LLM APIs, RAG, embeddings, vector search, agents, MCP, LLMOps, data processing |
+| CMS & ecommerce | WordPress, WooCommerce, ACF |
+| Databases | MySQL, PostgreSQL |
+| Infrastructure | Linux, Ubuntu, Nginx, Apache, PHP-FPM, Docker, Cloudflare |
+| Quality | WCAG, axe-core, Pa11y, HTML_CodeSniffer, html-validate, Nu HTML Checker, Lighthouse |
+| Development | Git, GitHub, GitLab, Bitbucket, Composer, npm |
 
-Custom software development, web applications, APIs, WordPress engineering, accessibility remediation, performance optimization, infrastructure, AI integrations, and technical consulting for businesses and international agencies.
+## Professional experience
 
-### Full Stack Developer
-**Grossa | Part-time | Remote | September 2026 – Present**
+| Role | Organization | Period |
+|---|---|---|
+| Senior Full Stack Developer & Technology Consultant | Independent | May 2018 – Present |
+| Founder & Digital Accessibility Specialist | Access Audit Lab | 2026 – Present |
+| Full Stack Developer — Part-time | Grossa | September 2026 – Present |
+| Full Stack Developer — Full-time | Grossa | February 2021 – August 2026 |
+| Web Developer | Thalú | July 2019 – August 2021 |
+| Web Developer | Ide Consultora | August 2018 – June 2019 |
+| Data Entry Operator | CONICET | April – December 2015 |
+| Computer & Electronics Technician | Independent | July 2008 – March 2014 |
 
-Development, maintenance, accessibility improvements, performance optimization, integrations, and technical support for international web projects.
+My broader technical background dates back to 2008, encompassing hardware, electronics, operating systems, networking and IT support.
 
-### Full Stack Developer
-**Grossa | Full-time | Remote | February 2021 – August 2026**
+## Academic background
 
-Full stack development of websites, custom applications, dashboards, integrations, and automation solutions.
+| Programme | Institution | Status |
+|---|---|---|
+| Computer Engineering | FACET — Universidad Nacional de Tucumán | In progress |
+| Advanced AI Development — Agents, RAG & LLMOps | UTN Buenos Aires | In progress |
+| Mixed Server Administration | UTN Facultad Regional Delta | Completed, 2026 |
+| Python for Machine Learning | UTN San Rafael | Completed, 2023 |
+| Web Development | Universidad San Pablo-T | Completed, 2019 |
 
-Responsibilities included WordPress and WooCommerce engineering, frontend and backend development, APIs, performance optimization, accessibility improvements, server management, and AI integrations.
+Complementary education includes Blue Team (2026), Offensive Security (2025), Google Analytics and Data Studio (UTN Buenos Aires, 2024), Scientific Programming Techniques (FACET, 2018), and university extension courses in computer engineering.
 
-### Web Developer
-**Thalú | Part-time | Hybrid | July 2019 – August 2021**
+## International collaboration
 
-Custom WordPress development, PHP programming, responsive frontend implementation, reusable components, performance improvements, and production support.
+I work remotely from Argentina with international companies, digital agencies and product teams.
 
-### Web Developer
-**Ide Consultora | Full-time | On-site | August 2018 – June 2019**
+- Complete software and AI development projects.
+- Architecture and technical consulting.
+- White-label engineering partnerships.
+- Infrastructure modernization and accessibility remediation.
+- Long-term B2B contracts and engineering collaborations.
 
-WordPress customization, PHP development, web interfaces, maintenance, troubleshooting, and responsive HTML email development.
+**[Let's discuss your project](mailto:contact@emilianogarcia.dev)**
 
----
+[Professional website](https://emilianogarcia.dev/) · [LinkedIn](https://www.linkedin.com/in/emilianogarciadeveloper/) · [Access Audit Lab](https://accessauditlab.com/)
 
-## Technology Stack
-
-**Languages:** PHP, JavaScript, Python, SQL, HTML, CSS
-
-**Backend:** Laravel, Node.js, FastAPI, REST APIs
-
-**Frontend:** React, Vite, Bootstrap, jQuery, SCSS
-
-**CMS & E-commerce:** WordPress, WooCommerce, ACF
-
-**Databases:** MySQL, PostgreSQL
-
-**Infrastructure:** Linux, Ubuntu, Nginx, Apache, PHP-FPM, Docker, Cloudflare
-
-**Accessibility & Performance:** WCAG, axe-core, Pa11y, Lighthouse, Core Web Vitals
-
-**Development Tools:** Git, GitHub, GitLab, Bitbucket, Composer, npm
-
-**AI & Automation:** LLM APIs, RAG, AI Assistants, Web Scraping, Workflow Automation
-
----
-
-<!--
-SELECTED ENGINEERING WORK
-
-Publish this section when the repositories are public,
-documented, tested, and ready for professional review.
-
-### WCAG Remediation Toolkit
-https://github.com/emilianogarciadeveloper/wcag-remediation-toolkit
-
-### Web Performance Playbook
-https://github.com/emilianogarciadeveloper/web-performance-playbook
-
-### WP Production Starter
-https://github.com/emilianogarciadeveloper/wp-production-starter
--->
-
-## Let's Connect
-
-I'm open to remote engineering opportunities, technical consulting, freelance projects, B2B contracts, and long-term collaborations with businesses and digital agencies.
-
-Whether you need a developer to join an existing team or someone to take ownership of a technical project, feel free to get in touch.
-
-**Website:** https://emilianogarcia.dev/
-
-**LinkedIn:** https://www.linkedin.com/in/emilianogarciadeveloper/
-
-**Accessibility Consulting:** https://accessauditlab.com/
-
-![Let's build something fast and reliable.](./footer.svg)
+![Engineering from architecture to production — Emiliano Garcia](./footer.svg)
